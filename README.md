@@ -17,9 +17,9 @@ The work combines document review, browser-based evidence collection, risk evalu
 
 No standalone screenshots are included in the repository at present. The original assessment documents are linked above and remain available in their submitted formats.
 
-## Security Auditing
+## Security Auditing and GDPR Analysis
 
-The GDPR audit assessed public-facing privacy and security information through an auditor's checklist. The exercise examined:
+The GDPR audit reviewed Elisa's public website and cookie/privacy information using an auditor's checklist. It examined:
 
 - whether unnecessary cookies can be rejected;
 - the usability and visual prominence of consent choices;
@@ -27,27 +27,13 @@ The GDPR audit assessed public-facing privacy and security information through a
 - browser cookie activity through developer tools;
 - the collection and purposes of personal data;
 - data correction and deletion procedures;
-- GDPR rights, including access and erasure;
+- customer rights, including access and erasure;
 - publicly disclosed security measures;
 - a final trust assessment supported by specific observations.
 
-The audit documented 40 or more cookies during the browser bonus exercise and noted that the number of stored cookies changed after consent selections. It also produced a six-point assessment of data transparency, purpose explanation, consent quality, rights usability, deletion information, and public security disclosure.
+The audit identified and evaluated data categories including visitor and analytics identifiers, browser session information, campaign data, Facebook Messenger-related information, and browser preferences. It considered the stated purposes and whether collection seemed justified, as well as how a customer might request access, correction, or deletion and circumstances in which not all data may be erased immediately.
 
-## GDPR Analysis
-
-The GDPR study used Elisa's public website and privacy/cookie information as the review basis. It identified and classified collected or observed data types, including visitor identifiers, analytics identifiers, browser session information, campaign data, Facebook Messenger-related data, and browser or device preferences.
-
-Each selected data category was evaluated for necessity and justification. The analysis also considered how the organisation could respond to a request to erase customer data, distinguishing between data that could be deleted and records that might need to remain for legal, operational, investigation, or statistical purposes.
-
-The exercise evaluated:
-
-- lawful and practical limitations on immediate erasure;
-- available channels for privacy rights requests;
-- exceptions or restrictions that should be explained to the data subject;
-- the difference between an absolute deletion request and the actual scope of the right to be forgotten;
-- the adequacy of publicly available security explanations.
-
-The resulting trust conclusion was "Pigem jah, aga meil tekkis mõni küsimus" ("rather yes, but a question remained"), subject to clearer information about complete deletion.
+The browser exercise recorded 40 or more cookies and noted that the number changed after consent selections. The final assessment rated six areas: data transparency, explanation of purposes, cookie choices, usability of rights, deletion information, and public explanation of data protection. Its trust conclusion was "Pigem jah, aga meil tekkis mõni küsimus" ("rather yes, but a question remained"), with a question about how customers can have their data deleted.
 
 ## Malware Analysis
 
@@ -151,6 +137,17 @@ The source work uses or proposes the following tools and techniques:
 ## Key Takeaways
 
 These exercises demonstrate practical experience reviewing privacy disclosures, assessing malware behaviors, analyzing a historical cyber incident, and translating security risks into concrete plans for access control, network design, backups, monitoring, and incident response.
+
+## References
+
+The following external sources are cited in the original assessment documents:
+
+- [Elisa](https://www.elisa.ee/) — website reviewed in the GDPR audit.
+- [Kaspersky: Threats](https://www.kaspersky.com/resource-center/threats) — malware comparison source.
+- [Cloudflare Learning Center](https://www.cloudflare.com/learning/) — malware comparison source.
+- [Amnesty International: Forensic Methodology Report — How to Catch NSO Group's Pegasus](https://www.amnesty.org/en/latest/research/2021/07/forensic-methodology-report-how-to-catch-nso-groups-pegasus/) — malware comparison source.
+- [Postimees: 2007 cyberattack report](https://www.postimees.ee/4092641/kuberrunnak-pani-10-aastat-tagasi-riigikogus-korraga-koik-telefonid-helisema) — Estonia incident analysis source.
+- [Wikipedia: 2007 cyberattacks against Estonia](https://et.wikipedia.org/wiki/2007._aasta_k%C3%BCberr%C3%BCnnakud_Eesti_vastu) — Estonia incident analysis source.
 
 ## Project Structure
 
