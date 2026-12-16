@@ -13,6 +13,13 @@ The portfolio brings together four practical cybersecurity studies. The original
 
 The work combines document review, browser-based evidence collection, risk evaluation, policy analysis, and structured technical planning. The source documents are in Estonian.
 
+## Educational Background
+
+The projects and exercises presented in this repository were completed as part of my IT studies. They demonstrate knowledge and practical skills developed through coursework, independent learning, and hands-on assignments in cybersecurity.
+
+The purpose of this portfolio is to document my learning progress, practical experience, and continued development in information security.
+
+
 ## Screenshots
 
 No standalone screenshots are included in the repository at present. The original assessment documents are linked above and remain available in their submitted formats.
