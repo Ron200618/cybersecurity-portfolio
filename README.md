@@ -4,14 +4,18 @@ This repository documents a selection of practical cybersecurity exercises cover
 
 ## Project Overview
 
-The portfolio brings together four practical cybersecurity studies:
+The portfolio brings together four practical cybersecurity studies. The original documents are available here:
 
-- a GDPR and consent audit of Elisa's public website and cookie practices;
-- a comparative malware analysis covering multiple malware categories and real-world examples;
-- an incident analysis of the 2007 cyberattacks against Estonia;
-- a technical security plan for a scenario company, TechNova Solutions, including network segmentation, access control, backups, encryption, monitoring, and incident response.
+- [GDPR and consent audit](docs/security-audits/gdpr-audit.pdf) of Elisa's public website and cookie practices;
+- [Malware comparison](docs/security-analysis/malware-comparison.docx) covering multiple malware categories and real-world examples;
+- [Incident analysis: Estonia 2007](docs/incident-analysis/estonia-2007.pdf);
+- [Technical security plan](docs/security-audits/technical-security-plan.pdf) for a scenario company, TechNova Solutions, including network segmentation, access control, backups, encryption, monitoring, and incident response.
 
 The work combines document review, browser-based evidence collection, risk evaluation, policy analysis, and structured technical planning. The source documents are in Estonian.
+
+## Screenshots
+
+No standalone screenshots are included in the repository at present. The original assessment documents are linked above and remain available in their submitted formats.
 
 ## Security Auditing
 
@@ -144,6 +148,10 @@ The source work uses or proposes the following tools and techniques:
 - Employee awareness and phishing simulation planning
 - Structured incident-response planning
 
+## Key Takeaways
+
+These exercises demonstrate practical experience reviewing privacy disclosures, assessing malware behaviors, analyzing a historical cyber incident, and translating security risks into concrete plans for access control, network design, backups, monitoring, and incident response.
+
 ## Project Structure
 
 ```text
@@ -158,3 +166,5 @@ cybersecurity-portfolio/
         ├── gdpr-audit.pdf
         └── technical-security-plan.pdf
 ```
+
+No screenshots directory is present because the repository currently contains no standalone screenshot files.
