@@ -19,11 +19,6 @@ The projects and exercises presented in this repository were completed as part o
 
 The purpose of this portfolio is to document my learning progress, practical experience, and continued development in information security.
 
-
-## Screenshots
-
-No standalone screenshots are included in the repository at present. The original assessment documents are linked above and remain available in their submitted formats.
-
 ## Security Auditing and GDPR Analysis
 
 The GDPR audit reviewed Elisa's public website and cookie/privacy information using an auditor's checklist. It examined:
